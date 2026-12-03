@@ -1,6 +1,8 @@
 # Neon Ridge Rush — best-racing-game-20261202-2000 (variant 2)
 
-[![make.fun](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/c/best-racing-game-20261202-2000)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/kombeltugumuda-gif/neon-ridge-rush/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/kombeltugumuda-gif/neon-ridge-rush/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 
 An original pseudo-3D racing game for the [make.fun best racing game bounty](https://make.fun/c/best-racing-game-20261202-2000). Play it with keyboard and mouse, offline, from static files: open `game/index.html` in desktop Chrome, or run `node serve.ts` and play at http://localhost:8080.
 
